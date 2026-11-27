@@ -25,10 +25,10 @@ const CONFIG = {
   DELOAD_FACTOR: 0.8,
   LOAD_THRESHOLD_HOURS: 10,
 
-  // Men's weekly questionnaire (Google Sheet shared as "Anyone with the link can view"):
-  // https://docs.google.com/spreadsheets/d/<SHEET_ID>/export?format=csv
-  // Its questions must be in the same order as the women's form. null = not set up yet.
-  QUESTIONNAIRE_URL: null,
+  // "2027 Men's National Team Weekly Training Log (Responses)", tab "Form Responses 1".
+  // The sheet must be shared as "Anyone with the link can view"; the /export URL serves it as CSV.
+  // Its questions must stay in the same order as the women's form.
+  QUESTIONNAIRE_URL: 'https://docs.google.com/spreadsheets/d/1xOpkzU8ImocEl4-vjmH88JGazm0q42nk-mP8TAY6x7Y/export?format=csv&gid=93352711',
 
   REFRESH_MINUTES: 15,
   TREND_WEEKS: 12,
